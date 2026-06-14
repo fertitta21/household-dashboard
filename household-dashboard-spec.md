@@ -38,7 +38,7 @@ Resetting logic: daily tasks reset at midnight (local time); weekly tasks reset 
 - target (number)
 - unit (optional, e.g. "$")
 - period: day / week / month
-- status derived from progress/target: on track (>=100%), in progress (>=50%), behind (<50%) — thresholds adjustable
+- status: derived from progress/target ratio — on track (≥100%), in progress (≥50%), behind (<50%); thresholds adjustable per goal
 
 ### Nutrition (attached to a nutrition-type task, per user per day)
 - calorie_target, calorie_actual
